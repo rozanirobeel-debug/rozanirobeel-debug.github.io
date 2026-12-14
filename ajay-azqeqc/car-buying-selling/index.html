@@ -22,8 +22,8 @@
     var b = '/ajay-azqeqc/', p = location.pathname; if (p.indexOf(b) === 0) p = '/' + p.slice(b.length); var m = p.match(/^\/([a-z-]+)\/?$/); if (m) d.dataset.view = m[1]; // main.ts drops it again if it is not a service
   })(document.documentElement);
 </script>
-  <script type="module" crossorigin src="/ajay-azqeqc/assets/index-7UYkSbaH.js"></script>
-  <link rel="stylesheet" crossorigin href="/ajay-azqeqc/assets/index-cifrdqrn.css">
+  <script type="module" crossorigin src="/ajay-azqeqc/assets/index-AdnZFXSB.js"></script>
+  <link rel="stylesheet" crossorigin href="/ajay-azqeqc/assets/index-B7AxaJe_.css">
 </head>
 <body>
 
@@ -87,6 +87,23 @@
   </header>
   <div>
     
+    <section class="t-calc value js" id="car-value" data-value>
+      <h3>What might your car fetch? <span class="test">Test</span></h3>
+      <form class="inputs" novalidate>
+        <div class="fld"><label for="v-brand">Make</label><select id="v-brand" name="brand" disabled><option value="">Make</option></select></div>
+        <div class="fld"><label for="v-model">Model</label><select id="v-model" name="model" disabled><option value="">Model</option></select></div>
+        <div class="fld"><label for="v-year">Year</label><select id="v-year" name="year" disabled><option value="">Year</option></select></div>
+        <div class="fld"><label for="v-km">Kilometres driven</label><input id="v-km" name="km" type="text" inputmode="numeric" autocomplete="off" placeholder="45,000"></div>
+        <div class="fld"><span class="lab">Condition</span><div class="chips" role="group" aria-label="Condition"><button type="button" data-cond="excellent" aria-pressed="false">Excellent</button><button type="button" data-cond="good" aria-pressed="true">Good</button><button type="button" data-cond="fair" aria-pressed="false">Needs work</button></div></div>
+      </form>
+      <div class="result" aria-live="polite">
+        <p class="tag">Asking price range · test estimate</p>
+        <p class="emi"><b data-v="range">—</b></p>
+        <p class="msg" data-v="note">Pick the car and enter the kilometres.</p>
+      </div>
+      <p class="example">A rough guide from a public set of used-car listings, mostly posted in late 2024. These are prices sellers asked, not prices cars sold for. It is not Ajay’s valuation or an offer.</p>
+      <a class="btn primary ask" href="https://wa.me/919223456069?text=Hello%20Ajay%2C%20I%20would%20like%20to%20ask%20about%20Car%20Buying%20%26%20Selling." rel="noopener">Ask Ajay to value my car</a>
+    </section>
     <section class="t-sec" id="car-buying-selling-steps">
       <h3>Buying, start to finish</h3>
       <ol class="nsteps"><li>Tell Ajay what you need the car for and what you want to spend.</li><li>Get a shortlist that fits, with the on-road cost of each laid out plainly.</li><li>Test drive the ones you like.</li><li>Settle the price and what is included.</li><li>Arrange the loan and the insurance, if you want them, in the same conversation.</li><li>Registration and paperwork are completed.</li><li>Take delivery after a final check of the car and its documents.</li></ol><h3>Selling, start to finish</h3>
@@ -139,6 +156,7 @@
       <a class="btn primary ask" href="https://wa.me/919223456069?text=Hello%20Ajay%2C%20I%20would%20like%20to%20ask%20about%20Car%20Loans." rel="noopener">Ask about a car loan</a>
       <a class="down" href="#car-loans-steps" data-scroll="car-loans-steps">Steps and documents <i aria-hidden="true">↓</i></a>
     </section>
+    
     <section class="t-sec" id="car-loans-steps">
       <h3>How it goes</h3>
       <ol class="nsteps"><li>Say which car and how much you plan to pay upfront.</li><li>Work out a comfortable monthly instalment with the calculator on this page.</li><li>Your eligibility is checked from your income and existing loans.</li><li>Offers from lenders are compared on rate, tenure, fees and prepayment terms.</li><li>Documents are collected once and submitted.</li><li>The lender sanctions the loan and you sign the agreement.</li><li>The lender pays the dealer, and the lender’s name is noted on the car’s registration until the loan is repaid.</li></ol>
@@ -190,6 +208,7 @@
       <a class="btn primary ask" href="https://wa.me/919223456069?text=Hello%20Ajay%2C%20I%20would%20like%20to%20ask%20about%20Home%20Loans." rel="noopener">Ask about a home loan</a>
       <a class="down" href="#home-loans-steps" data-scroll="home-loans-steps">Steps and documents <i aria-hidden="true">↓</i></a>
     </section>
+    
     <section class="t-sec" id="home-loans-steps">
       <h3>How it goes</h3>
       <ol class="nsteps"><li>Share the property you have in mind, or your budget if you are still looking.</li><li>Your eligibility is worked out from income, age and existing commitments.</li><li>Lenders are compared on rate type, tenure, fees and prepayment terms.</li><li>The application goes in with your income and property papers.</li><li>The lender carries out its legal and technical checks on the property.</li><li>The loan is sanctioned and you sign the loan agreement.</li><li>The money is disbursed, in one payment or in stages as the building progresses.</li></ol>
@@ -241,6 +260,7 @@
       <a class="btn primary ask" href="https://wa.me/919223456069?text=Hello%20Ajay%2C%20I%20would%20like%20to%20ask%20about%20Project%20Loans." rel="noopener">Ask about a project loan</a>
       <a class="down" href="#project-loans-steps" data-scroll="project-loans-steps">Steps and documents <i aria-hidden="true">↓</i></a>
     </section>
+    
     <section class="t-sec" id="project-loans-steps">
       <h3>How it goes</h3>
       <ol class="nsteps"><li>Describe the project: what it is, what it costs, and how it will earn.</li><li>The requirement is shaped into a project report a lender can assess.</li><li>Suitable lenders are approached.</li><li>The lender appraises the project, the business and the security offered.</li><li>Terms are agreed and the loan is sanctioned.</li><li>Security and loan documents are completed.</li><li>Funds are released in stages against progress.</li></ol>
@@ -295,6 +315,7 @@
       <a class="btn primary ask" href="https://wa.me/919223456069?text=Hello%20Ajay%2C%20I%20would%20like%20to%20ask%20about%20Insurance." rel="noopener">Ask about insurance</a>
       <a class="down" href="#insurance-steps" data-scroll="insurance-steps">Steps and documents <i aria-hidden="true">↓</i></a>
     </section>
+    
     <section class="t-sec" id="insurance-steps">
       <h3>How it goes</h3>
       <ol class="nsteps"><li>Say what you want to protect and what cover you already have.</li><li>The gaps are identified.</li><li>Policies are compared on what they cover, what they exclude and what they cost.</li><li>The proposal form is completed accurately, and any medical checks or inspections arranged.</li><li>The policy is issued and explained in plain words.</li><li>Renewals are tracked so cover does not lapse.</li><li>If something happens, you have help filing the claim and following it up.</li></ol>
@@ -321,6 +342,7 @@
     <p>Start investing, with the choices explained.</p>
   </header>
   <div>
+    
     
     <section class="t-sec" id="mutual-funds-steps">
       <h3>How it goes</h3>
