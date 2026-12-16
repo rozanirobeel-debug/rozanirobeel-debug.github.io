@@ -19,16 +19,20 @@
 <script>
   (function (d) {
     d.classList.add('has-js');
-    var b = '/ajay-azqeqc/', p = location.pathname; if (p.indexOf(b) === 0) p = '/' + p.slice(b.length); var m = p.match(/^\/([a-z-]+)\/?$/); if (m) d.dataset.view = m[1]; // main.ts drops it again if it is not a service
+    var b = '/ajay-azqeqc/', p = location.pathname;
+    // the address people are given opens on the living world; his page (?ajay) and the service pages stay as they are
+    if ((p === b || p === b + 'index.html') && !/[?&]ajay\b/.test(location.search)) { location.replace(b + 'world/' + location.search); return; } if (p.indexOf(b) === 0) p = '/' + p.slice(b.length); var m = p.match(/^\/([a-z-]+)\/?$/); if (m) d.dataset.view = m[1]; // main.ts drops it again if it is not a service
     // the home page waits behind a loading screen until the street is ready; never longer than this
+    else if (/[?&]ajay\b/.test(location.search)) d.classList.add('ajay'); // the end of the living world: his page without the street tour
     else {
       d.classList.add('loading'); setTimeout(function () { d.classList.add('slow'); }, 3500); setTimeout(function () { d.classList.remove('loading'); }, 15000);
       var l = document.createElement('link'); l.rel = 'preload'; l.as = 'fetch'; l.crossOrigin = 'anonymous'; l.href = b + 'scene/gl/street.glb'; document.head.appendChild(l); // the biggest file starts now, not after the script
     }
   })(document.documentElement);
 </script>
-  <script type="module" crossorigin src="/ajay-azqeqc/assets/index-BbP95uyF.js"></script>
-  <link rel="stylesheet" crossorigin href="/ajay-azqeqc/assets/index-DpRmwEla.css">
+  <script type="module" crossorigin src="/ajay-azqeqc/assets/main-Dvobdc15.js"></script>
+  <link rel="modulepreload" crossorigin href="/ajay-azqeqc/assets/preload-helper-DnSCWtES.js">
+  <link rel="stylesheet" crossorigin href="/ajay-azqeqc/assets/main-DMT6ejO2.css">
 </head>
 <body>
 
@@ -130,6 +134,7 @@
   <p class="tbc"><span class="ph">Still to be confirmed with Ajay: which number takes WhatsApp and which takes calls, registrations, address, email, hours.</span></p>
   </div>
   <nav class="foot" aria-label="Services"><a href="/ajay-azqeqc/car-buying-selling/" data-go="car-buying-selling">Car Buying &amp; Selling</a><a href="/ajay-azqeqc/car-loans/" data-go="car-loans">Car Loans</a><a href="/ajay-azqeqc/home-loans/" data-go="home-loans">Home Loans</a><a href="/ajay-azqeqc/project-loans/" data-go="project-loans">Project Loans</a><a href="/ajay-azqeqc/insurance/" data-go="insurance">Insurance</a><a href="/ajay-azqeqc/mutual-funds/" data-go="mutual-funds">Mutual Funds</a></nav>
+  <p class="credit">Car model: <a href="https://sketchfab.com/3d-models/bf29aca039c447ab913608e3f6818875" rel="noopener">“Gourami - Luxury Saloon” by Fishboe</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>, adapted.</p>
 </section>
 
 </div>
